@@ -1,6 +1,6 @@
 cask "heres" do
-  version "0.2.1"
-  sha256 "7aa83bb532bbe7981a76c76a88a752659f4343ebc71b1151658559cb23181e46"
+  version "0.3.0"
+  sha256 "a9463205946b7a23aec8c3b715ec30fa8d5d0a75f0be104c662c365813b5d31c"
 
   url "https://github.com/trenchrun/heres/releases/download/v#{version}/heres-#{version}-arm64.dmg"
   name "Heres"
